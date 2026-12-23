@@ -50,7 +50,7 @@ cp .env.example .env   # 把 token 填進 ARC_REFRESH_TOKEN=
    POST https://securetoken.googleapis.com/v1/token?key=...
    ```
 
-6. 打開它的 request body，複製 `refreshToken` 的值（不含引號；網址裡的 `key` 不是 token）：
+6. 打開它的 request body，複製 `refreshToken` 的值：
 
    ![request body 中的 refreshToken](/resource/tk.png)
 

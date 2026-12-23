@@ -1,6 +1,6 @@
 # Arc Is Not DEAD
 
-English | [繁體中文](arc-sunset/README.zh-TW.md)
+English | [繁體中文](/README.zh-TW.md)
 
 Supported Arc version: 1.178.2 (the latest and the last ver :( )
 > only for macOS
@@ -52,7 +52,7 @@ How it works: when Arc's short-lived token expires, Arc uses the `refreshToken` 
    POST https://securetoken.googleapis.com/v1/token?key=...
    ```
 
-6. Open its request body and copy the value of `refreshToken` (without the quotes; the `key` in the URL is not the token):
+6. Open its request body and copy the value of `refreshToken` 
 
    ![refreshToken in the request body](/resource/tk.png)
 
